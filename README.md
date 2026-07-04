@@ -80,6 +80,15 @@
 
 **Status:** 🟢 In Development
 
+### 🛒 [Ecommerce Storefront](https://github.com/sumitrana1020/Ecommerce-Storefront)
+*Full-stack e-commerce web app — product browsing, cart management, and order processing with JWT-secured APIs.*
+
+**Tech:** Spring Boot (Java) · React (Vite) · MySQL · Spring Security · JWT
+
+**Complexity:** RESTful API with layered architecture (Controller → Service → Repository); JWT auth middleware runs in `O(1)` per request; cart and order aggregation in `O(n)` over items.
+
+**Status:** 🟡 In Progress
+
 ---
 
 ## 📊 GitHub Stats
