@@ -89,6 +89,16 @@
 
 **Status:** 🟡 In Progress
 
+### 📅 [TimetableAp](https://github.com/sumitrana1020/TimetableApp)
+
+*Desktop-based intelligent timetable scheduling system that automatically generates conflict-free academic timetables using Constraint Satisfaction Problem (CSP) techniques and Simulated Annealing optimization.*
+
+**Tech:** Python · PySide6 (Qt) · SQLite3 · OpenPyXL · QThread · PyInstaller
+
+**Complexity:** CSP-based scheduling engine with Simulated Annealing optimization to minimize timetable conflicts; multi-threaded timetable generation using QThread ensures a responsive UI; SQLite provides efficient timetable, faculty, and course management, while Excel export is handled via OpenPyXL.
+
+**Status:** 🟢 Completed
+
 ---
 
 ## 📊 GitHub Stats
