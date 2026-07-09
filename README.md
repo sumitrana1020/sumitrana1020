@@ -13,7 +13,7 @@
 
 ## 🧑‍💻 About Me
 
-- 🎓 2nd year CS student, into algorithms, theory of computation, and full-stack dev
+- 🎓 3rd year CS student, into algorithms, theory of computation, and full-stack dev
 - 🔍 I enjoy understanding the *why* behind concepts, not just the steps
 - 🛠️ Currently building projects across web (React/Node) and core CS (DSA, Java, C/C++)
 - 🚀 Open to internship opportunities
@@ -87,7 +87,7 @@
 
 **Complexity:** RESTful API with layered architecture (Controller → Service → Repository); JWT auth middleware runs in `O(1)` per request; cart and order aggregation in `O(n)` over items.
 
-**Status:** 🟡 In Progress
+**Status:** 🟢 Completed
 
 ### 📅 [TimetableAp](https://github.com/sumitrana1020/TimetableApp)
 
