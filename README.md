@@ -89,7 +89,7 @@
 
 **Status:** 🟢 Completed
 
-### 📅 [TimetableAp](https://github.com/sumitrana1020/TimetableApp)
+### 📅 [TimetableApp](https://github.com/sumitrana1020/TimetableApp)
 
 *Desktop-based intelligent timetable scheduling system that automatically generates conflict-free academic timetables using Constraint Satisfaction Problem (CSP) techniques and Simulated Annealing optimization.*
 
