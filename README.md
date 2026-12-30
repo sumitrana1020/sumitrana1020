@@ -20,16 +20,6 @@
 
 ---
 
-## ⚡ Skills
-
-| Category | Stack |
-|---|---|
-| **Languages** | C · C++ · Java · Python · JavaScript |
-| **Web** | HTML · CSS · React · Node.js |
-| **CS Fundamentals** | Data Structures & Algorithms · Theory of Computation · OOP |
-
----
-
 ## 🧰 Tech Stack
 
 **Languages**
@@ -69,38 +59,6 @@
 
 ---
 
-## 🚧 Projects
-
-### 🔎 [SmartSearch AI](https://github.com/sumitrana1020/SmartSearchAI)
-*Full-stack AI-powered search engine — real-time web search with AI-generated, cited summaries.*
-
-**Tech:** C++ (Crow) · JavaScript · SQLite · Gemini API · Serper API
-
-**Complexity:** Search retrieval is bounded by the external API (`O(1)` per call from the app's side); citation-marker parsing and rendering run in `O(n)` over the summary length.
-
-**Status:** 🟢 In Development
-
-### 🛒 [Ecommerce Storefront](https://github.com/sumitrana1020/Ecommerce-Storefront)
-*Full-stack e-commerce web app — product browsing, cart management, and order processing with JWT-secured APIs.*
-
-**Tech:** Spring Boot (Java) · React (Vite) · MySQL · Spring Security · JWT
-
-**Complexity:** RESTful API with layered architecture (Controller → Service → Repository); JWT auth middleware runs in `O(1)` per request; cart and order aggregation in `O(n)` over items.
-
-**Status:** 🟢 Completed
-
-### 📅 [TimetableApp](https://github.com/sumitrana1020/TimetableApp)
-
-*Desktop-based intelligent timetable scheduling system that automatically generates conflict-free academic timetables using Constraint Satisfaction Problem (CSP) techniques and Simulated Annealing optimization.*
-
-**Tech:** Python · PySide6 (Qt) · SQLite3 · OpenPyXL · QThread · PyInstaller
-
-**Complexity:** CSP-based scheduling engine with Simulated Annealing optimization to minimize timetable conflicts; multi-threaded timetable generation using QThread ensures a responsive UI; SQLite provides efficient timetable, faculty, and course management, while Excel export is handled via OpenPyXL.
-
-**Status:** 🟢 Completed
-
----
-
 ## 📊 GitHub Stats
 <div align="center">
 
@@ -111,6 +69,4 @@
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=sumitrana1020&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 </div>
-
-<p align="center"><i>Always learning, always building.</i></p>
 
